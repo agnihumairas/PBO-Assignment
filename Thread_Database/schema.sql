@@ -1,0 +1,14 @@
+CREATE DATABASE IF NOT EXISTS campus_db;
+USE campus_db;
+
+CREATE TABLE IF NOT EXISTS students (
+    nim   VARCHAR(20)  PRIMARY KEY,
+    name  VARCHAR(100) NOT NULL,
+    major VARCHAR(100) NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS activity_log (
+    id         INT AUTO_INCREMENT PRIMARY KEY,
+    action     VARCHAR(100) NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
